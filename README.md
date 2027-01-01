@@ -8,4 +8,4 @@ It is becoming increasingly common for Vision-Language Assistants (VLAs) built f
 
 This was an individual research project conducted for the course **End to End Deep Learning** by Professor Christopher Kanan at University of Rochester.
 
-This project was showcased at the [ACM New York Celebration of Women in Computing 2025](https://www.nycwic.org/) as a Poster Presentation. 
+This project was showcased as a [Poster Presentation](VLA%Poster%Presentation.pdf) at the [ACM New York Celebration of Women in Computing 2025](https://www.nycwic.org/). 
